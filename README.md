@@ -1,1 +1,2 @@
-Created by Lee, a Korean Jr. college student(CSE) for academic purposes.(course: Mahcine Learning, only projects most of them made by myself..)  
+Created by Lee, a Korean 2nd grade Jr. college student(CSE).(course: Data Visualization, Mahcine Learning)  
+Pushed only projects mostly made by myself..  
